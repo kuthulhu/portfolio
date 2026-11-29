@@ -15,6 +15,7 @@ export const software: ToolItem[] = [
   { name: 'Jitter', logo: 'jitter' },
   { name: 'Adobe Suite', logo: 'adobe' },
   { name: 'VS Code', logo: 'vscode' },
+  { name: 'Antigravity', logo: 'antigravity' },
   { name: 'Claude', logo: 'claude' },
 ];
 
